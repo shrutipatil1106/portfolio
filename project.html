@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eeeeee;
+      margin: 0;
+      padding: 0;
+    }
+
+    .title {
+      background-color: #4a90e2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav button {
+      background-color: white;
+      color: #4a90e2;
+      border: none;
+      padding: 6px 12px;
+      margin: 5px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .nav button:hover {
+      background-color: #dbe9ff;
+    }
+
+    .box {
+      background-color: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 5px;
+      position: relative;
+    }
+
+    .box::before {
+      content: "";
+      display: block;
+      height: 140px;
+      margin-top: -140px;
+      visibility: hidden;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="title">
+    <h1>SHRUTI</h1>
+    <p>Student | Developer | Learner</p>
+
+    <div class="nav">
+      <a href="#about"><button>About</button></a>
+      <a href="#skills"><button>Skills</button></a>
+      <a href="#projects"><button>Projects</button></a>
+      <a href="#experience"><button>Experience</button></a>
+      <a href="#contact"><button>Contact</button></a>
+    </div>
+  </div>
+
+  <div class="box" id="about">
+    <h2>About Me</h2>
+    <p>
+     HI !! I am shruti.
+    </p>
+  </div>
+
+  <div class="box" id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>Javascript</li>
+      <li>HTML and CSS</li>
+      <li>C++/C</li>
+    </ul>
+  </div>
+
+  <div class="box" id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>Simple calculator</li>
+      <li>Weather prediction</li>
+      <li>website</li>
+    </ul>
+  </div>
+
+  <div class="box" id="experience">
+  <h2>Experience</h2>
+  <h3>Web Development Intern</h3>
+  <p><strong>ABC Tech Solutions</strong> | June 2025 – August 2025</p>
+  <ul>
+    <li>Designed and developed responsive web pages using HTML, CSS, and JavaScript</li>
+    <li>Worked on improving website UI and user experience</li>
+    <li>Collaborated with team members to fix bugs and add new features</li>
+  </ul>
+</div>
+
+
+  <div class="box" id="contact">
+    <h2>Contact</h2>
+    <p>Email: shruti@email.com</p>
+    <p>Website: shru123website.com</p>
+  </div>
+
+</body>
+</html>
